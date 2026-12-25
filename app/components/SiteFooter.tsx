@@ -23,7 +23,7 @@ export default function SiteFooter() {
       </div>
       <div className="footer-bottom">
         <span>© {new Date().getFullYear()} Noily&apos;s Window Treatment &amp; More</span>
-        <span className="aw-credit"><span>Diseño y desarrollo por</span><img src={asset('/media/aw-rise-logo.webp')} alt="Logo de AW-RiseCR" /><strong>AW-RiseCR</strong></span>
+        <a className="aw-credit" href="https://awrisecr.com/" target="_blank" rel="noopener"><span>Diseño y desarrollo por</span><img src={asset('/media/aw-rise-logo.webp')} alt="Logo de AW-RiseCR" /><strong>AW-RiseCR</strong></a>
       </div>
     </footer>
   );
